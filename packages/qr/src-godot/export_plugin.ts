@@ -1,4 +1,5 @@
 interface QrExportOptionOverrides {
+  [key: string]: unknown;
   "plugins/QRPlugin"?: boolean;
   "plugins/NativeCameraPlugin"?: boolean;
 }
