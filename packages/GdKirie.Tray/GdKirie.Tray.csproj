@@ -24,7 +24,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="GdKirie.EventaAdapter" Version="0.16.0" ExcludeAssets="contentFiles" />
+    <PackageReference Include="GdKirie.EventaAdapter" Version="0.17.0" ExcludeAssets="contentFiles" />
     <None Include="README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 

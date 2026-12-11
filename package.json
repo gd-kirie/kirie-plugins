@@ -3,7 +3,7 @@
   "version": "0.15.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "build:packages": "pnpm -r run build",
     "lint:eslint": "eslint .",
@@ -17,6 +17,6 @@
     "bumpp": "catalog:",
     "eslint": "catalog:",
     "eslint-plugin-format": "catalog:",
-    "kirie": "0.16.0"
+    "kirie": "0.17.0"
   }
 }
