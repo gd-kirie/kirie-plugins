@@ -5,7 +5,7 @@
     <Nullable>enable</Nullable>
     <IsAotCompatible>true</IsAotCompatible>
     <PackageId>GdKirie.Qr</PackageId>
-    <Version>0.15.0</Version>
+    <Version>0.17.0</Version>
     <Authors>Moeru AI</Authors>
     <Description>QR generation and mobile camera scanning over Kirie Eventa IPC.</Description>
     <PackageTags>godot;kirie;eventa;qr</PackageTags>
