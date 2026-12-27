@@ -12,7 +12,7 @@ catalog:
   bumpp: ^12.3.0
   eslint: ^10.17.0
   eslint-plugin-format: ^2.0.1
-  tsdown: ^0.23.12
+  tsdown: ^0.23.13
   typescript: ^6.0.3
   typescript-to-gdscript: ^0.2.1
   vitest: 4.1.12
@@ -22,7 +22,7 @@ minimumReleaseAgeExclude:
   - '@gd-kirie/ipc-eventa@0.16.0 || 0.17.0'
   - '@gd-kirie/ipc@0.16.0 || 0.17.0'
   - kirie@0.16.0 || 0.17.0
-  - tsdown@0.23.9 || 0.23.10 || 0.23.11 || 0.23.12
+  - tsdown@0.23.9 || 0.23.10 || 0.23.11 || 0.23.12 || 0.23.13
   - typescript-to-gdscript@0.1.15 || 0.2.1
   - rolldown-plugin-dts@0.30.5 || 0.31.0 || 0.31.3
   - eslint@10.16.0 || 10.17.0
